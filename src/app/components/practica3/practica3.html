@@ -1,0 +1,26 @@
+    <div class="row row-cols-6">
+        @for (ar of articulos; track ar.id) {
+        <div class="card col" style="margin: 2px; padding: 2px;">
+            <img src="assets/images/{{ar.id}}.jpg" class="card-img" alt="Imagen movil">
+            <div class="card-body">
+                <h5 class="card-title">{{ar.precio}}</h5>
+                <p class="card-text">{{ar.descripcion}}</p>
+                <p class="card-text">{{ar.unidades}}</p>
+                <b>
+                    <p class="card-text text-center">{{ar.precio}}</p>
+                </b>
+            </div>
+            <button class="btn btn-primary" [disabled]="ar.unidades == 0? true:false">Comprar</button>
+        </div>
+        }
+    </div>
+<div style="margin-top: 4cm">
+    id:<input type="text" [(ngModel)]="id">
+    <button class="btn btn-info" (click)="buscar()">Buscar</button>
+    <br>
+    <button class="btn btn-danger" (click)="restar()">Restar</button>
+    <button class="btn btn-info" (click)="sumar()">Sumar</button>
+    <br>
+    <button class="btn btn-info" (click)="modificar(+1)">Sumar</button>
+    <button class="btn btn-danger" (click)="modificar(-1)">Restar</button>
+</div>
