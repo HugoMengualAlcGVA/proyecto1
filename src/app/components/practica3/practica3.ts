@@ -36,6 +36,9 @@ export class Practica3 {
     this.articulo.unidades += uds
   }
 
+  verArticulos(){
+    
+  }
   /*metodo(){
    this.frutas.forEach((a) => console.log(a.nombre+" "+a.precio))
 
