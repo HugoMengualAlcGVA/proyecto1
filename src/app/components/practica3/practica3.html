@@ -10,8 +10,7 @@
                 <p class="card-text text-center">{{ar.precio}}</p>
             </b>
         </div>
-        <button [class]="ar.unidades == 0? 'btn btn-danger':'btn btn-primary'" 
-        [class]="ar.unidades == 0" (click)="verArticulos()">
+        <button [class]="ar.unidades == 0? 'btn btn-danger':'btn btn-primary'" (click)="verArticulos()">
             Comprar
         </button>
     </div>

@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
 import { ARTICULOS } from '../../Modelos/datos';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-ejercicio2',
@@ -11,6 +12,8 @@ export class Ejercicio2 {
   articulos = ARTICULOS
   categorias: String[] = []
 
+  constructor( private router: Router ) {}
+
   findCategorias(){
     this.articulos.forEach(element => {
       if(this.categorias.findIndex( (i) => i == element.categoria) != -1){
@@ -21,5 +24,9 @@ export class Ejercicio2 {
     console.log(this.articulos);
     
     console.log(this.categorias);
+  }
+
+  volverInicio(){
+    this.router.navigate(['']);
   }
 }
